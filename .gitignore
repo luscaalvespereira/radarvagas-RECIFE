@@ -1,0 +1,17 @@
+# Dependências e ambientes
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Segredos e configurações locais
+.env
+.env.local
+.env.*.local
+
+# Deploy e builds
+.vercel/
+.next/
+dist/
+build/
